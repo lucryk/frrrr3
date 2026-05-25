@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "KvEjqnNUMut4kc4E+NvDSkm0KJESRBmrGB5S3kmFfJE=",
+  "Source": "Task3_SecureApi",
+  "BasePath": "_content/Task3_SecureApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
